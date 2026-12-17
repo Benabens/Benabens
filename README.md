@@ -42,7 +42,7 @@ Learns each course's exam format from past papers, weights every topic by how he
 ## 💼 Experience
 
 - **Biosynex** *(Euronext-listed rapid diagnostics)* — AI Engineer, part-time · since Oct 2026<br>
-  Building a RAG copilot over regulatory and quality documents and AI agents for the executive team.
+  Context engineering for the Claude Enterprise rollout: a Markdown context base per executive wired to email and files via MCP, plus a permission-aware RAG over regulatory SharePoint documents.
 - **EPFL** — Teaching Assistant, Mechanics (PHYS-101) and Linear Algebra (MATH-111) · since Sep 2026<br>
   Mechanics course of 1,000+ students; I lead a weekly exercise session and answer questions on the course forum.
 - **NanoSynex** *(Technion medtech spin-off)* — Software Engineer, ML & Statistical Modeling · Jun – Sep 2024<br>
