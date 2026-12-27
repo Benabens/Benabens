@@ -15,25 +15,21 @@ I build software end to end and ship it, I teach two first-year courses, and I t
 
 ## 🚀 Projects
 
-**[Gaming Addiction Prediction](https://github.com/Benabens/addiction-classifier-numpy)** — ML from scratch, EPFL CS-233 *(team of 3)*<br>
+**[Gaming Addiction Prediction](https://github.com/Benabens/addiction-classifier-numpy)** — ML from scratch, EPFL CS-233<br>
 <sub>Python · NumPy · no ML libraries</sub><br>
-Predicts gaming-addiction level (3 classes) and score (0–10) from gaming and mental-health data with KNN, logistic/linear regression, K-Means and an MLP with hand-written backpropagation. An inverse-frequency weighted cross-entropy lifted rarest-class recall from **0 to 0.69** and macro-F1 from **0.55 to 0.76** (5-fold CV).
+Predicts gaming-addiction level (3 classes) and score (0–10) from gaming and mental-health data with KNN, logistic/linear regression, K-Means and an MLP with hand-written backpropagation. An inverse-frequency weighted cross-entropy lifted rarest-class recall from **0 to 0.69** and macro-F1 from **0.55 to 0.76** (held-out test set).
 
-**[ReCHor](https://github.com/Benabens/ReCHor)** — public-transport journey planner, EPFL CS-108<br>
-<sub>Java · JavaFX</sub><br>
-Finds every Pareto-optimal journey between two Swiss stops (Connection Scan Algorithm) over real CFF timetables (**~258 MB**), with memory-mapped, bit-packed timetable storage and a JavaFX UI with autocomplete and iCalendar export. **44** classes, **~3,600** lines of tests.
+**[ReCHor](https://github.com/Benabens/ReCHor)** — multi-criteria route optimizer for Swiss public transport<br>
+<sub>Java · C++</sub><br>
+Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. A C++ rewrite of the core search replaces the walk over each Pareto front with cumulative label vectors: about 4x faster on a single thread, with results identical to the Java engine on 110 test destinations.
 
-**[ICoop](https://github.com/Benabens/ICoop)** — two-player cooperative 2D game, EPFL CS-107<br>
-<sub>Java</sub><br>
-Fire-and-water co-op game with a boss fight; interactions via double dispatch (visitor pattern).
+**[Kairo](https://kairocareer.app)** — AI job-search platform *(code private)*<br>
+<sub>Python · TypeScript · Next.js · MCP · LLM APIs · PostgreSQL (Supabase) · Stripe · GitHub Actions · Railway · Vercel</sub><br>
+Live subscription product since Oct 2026. An MCP server (60+ tools) lets users run their job search directly from Claude or ChatGPT; its eval suite (tool choice, writes, refusals, prompt injection) exposed failures whose fixes took task success from 63% to 100% on 41 requests. A Python pipeline collects and deduplicates openings from job boards and career pages, and LLM workers score them against each user's profile through a PostgreSQL job queue with atomic claims, crash recovery, schema-checked outputs and spend caps.
 
-**[Kairo](https://kairocareer.app)** — internship search and application platform *(code private)*<br>
-<sub>Next.js · TypeScript · Python · PostgreSQL (Supabase, row-level security) · GitHub Actions · Railway · Vercel</sub><br>
-Live with public users since Oct 2026. A scheduled Python pipeline pulls openings from employers' public job feeds and ATS APIs, deduplicates them, then an LLM worker scores each one against every user's profile. Multi-tenant Postgres isolated by row-level security; an application copilot drafts each form answer with its source and flags uncertain ones; a referral finder links every opening to the user's connections at that company. **160+** tests, CI.
-
-**[Cortex](https://cortexexam.com)** — exam-preparation platform · [code](https://github.com/Benabens/cortex)<br>
-<sub>Next.js · TypeScript · PostgreSQL · Drizzle · LaTeX · Railway</sub><br>
-Learns each course's exam format from past papers, weights every topic by how heavily it was examined, schedules spaced revision on weak points, and generates faithful practice exams via a multi-pass LLM pipeline. Answers are accepted only if verified by sandboxed code execution or symbolic checks. I used it to prepare my own exams in **3** EPFL courses. **330+** tests.
+**[Cortex](https://cortexexam.com)** — AI exam-preparation platform, live subscription product · [code](https://github.com/Benabens/cortex)<br>
+<sub>TypeScript · Next.js · MCP · LLM APIs · PostgreSQL · Stripe · Docker · LaTeX · GitHub Actions · Railway</sub><br>
+Learns each course's exam format from past papers and generates practice exams in it; long jobs resume after a crash. An eval bench (fixed cases, blind LLM judge, regression gate in CI) compares models and prompts on quality, cost and run time. Paid generations are safe under concurrency (8 simultaneous requests, one job, one charge). The remote MCP server (OAuth 2.1) is in the official MCP registry, so students can practise from Claude or ChatGPT.
 
 <sub>**Other projects:** [Verilog digital-logic library](https://github.com/Benabens/fds-digital-logic) (self-checking testbench for every module) · networking and UNIX-filesystem project in C (EPFL CS-202, in a pair) · [VeriReason](https://github.com/Benabens/verireason), a PyTorch Transformer from first principles *(in progress)* · [Reed-Solomon QR-code generator](https://github.com/Benabens/QRCodeGenerator) (Java, CS-107) · [my website](https://benjaminabensur.com) ([code](https://github.com/Benabens/portfolio))</sub>
 
@@ -42,7 +38,7 @@ Learns each course's exam format from past papers, weights every topic by how he
 ## 💼 Experience
 
 - **Biosynex** *(Euronext-listed rapid diagnostics)* — AI Engineer, part-time · since Oct 2026<br>
-  Context engineering for the Claude Enterprise rollout: a Markdown context base per executive wired to email and files via MCP, plus a permission-aware RAG over regulatory SharePoint documents.
+  Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. Shared agent memory (context engineering): a Markdown knowledge base every agent reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).
 - **EPFL** — Teaching Assistant, Mechanics (PHYS-101) and Linear Algebra (MATH-111) · since Sep 2026<br>
   Mechanics course of 1,000+ students; I lead a weekly exercise session and answer questions on the course forum.
 - **NanoSynex** *(Technion medtech spin-off)* — Software Engineer, ML & Statistical Modeling · Jun – Sep 2024<br>
@@ -60,5 +56,6 @@ Learns each course's exam format from past papers, weights every topic by how he
 
 **Languages** — Python, TypeScript/JavaScript, Java, C/C++, SQL, Verilog, x86/RISC-V assembly<br>
 **ML & AI** — PyTorch, scikit-learn, NumPy, pandas, matplotlib<br>
-**Web & systems** — Next.js, React, Node.js, REST APIs, PostgreSQL, Supabase, web scraping, GitHub Actions, Linux, POSIX sockets, Git<br>
+**Agents & LLMs** — multi-agent orchestration, MCP, tool calling, RAG, LLM evals, context engineering, guardrails, Claude Code, Codex<br>
+**Web & systems** — Next.js, React, Node.js, REST APIs, PostgreSQL, Supabase, Docker, GitHub Actions, Linux, POSIX sockets, Git<br>
 **Spoken** — French (native), English (fluent), Hebrew (basic), Spanish (basic)
