@@ -23,7 +23,7 @@ Predicts gaming-addiction level (3 classes) and score (0–10) from gaming and m
 <sub>Java · C++</sub><br>
 Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++, about 4x faster on one thread: compact label arrays replace list scans, with the same results as the Java engine on 110 test destinations.
 
-**[Kairo](https://kairocareer.app)** — AI job-search platform *(code private)*<br>
+**[Kairo](https://kairocareer.app)** — AI job-search platform, live subscription product · [code excerpt](https://github.com/Benabens/kairo)<br>
 <sub>Python · TypeScript · Next.js · MCP · LLM APIs · PostgreSQL (Supabase) · Stripe · GitHub Actions · Railway · Vercel</sub><br>
 Live subscription product since Oct 2026. An MCP server (60+ tools), published in the official Claude and ChatGPT directories, lets users run their job search from their own assistant; its eval suite (tool choice, writes, refusals, prompt injection) exposed failures whose fixes took task success from 63% to 100% on 41 requests. A Python pipeline collects and deduplicates openings from job boards and career pages, and LLM workers score them against each user's profile through a PostgreSQL job queue with atomic claims, crash recovery, schema-checked outputs and spend caps.
 
@@ -31,7 +31,7 @@ Live subscription product since Oct 2026. An MCP server (60+ tools), published i
 <sub>TypeScript · Next.js · MCP · LLM APIs · PostgreSQL · Stripe · Docker · LaTeX · GitHub Actions · Railway</sub><br>
 Learns each course's exam format from past papers and generates practice exams in it; long jobs resume after a crash. An eval bench (fixed cases, blind LLM judge, regression gate in CI) compares models and prompts on quality, cost and run time. If a user sends the same request several times at once, only one exam is generated and billed. Its MCP server, with secure sign-in (OAuth), is published in the official Claude and ChatGPT directories and in the MCP registry.
 
-<sub>**Other projects:** [Verilog digital-logic library](https://github.com/Benabens/fds-digital-logic) (self-checking testbench for every module) · networking and UNIX-filesystem project in C (EPFL CS-202, in a pair) · [VeriReason](https://github.com/Benabens/verireason), a PyTorch Transformer from first principles *(in progress)* · [Reed-Solomon QR-code generator](https://github.com/Benabens/QRCodeGenerator) (Java, CS-107) · [my website](https://benjaminabensur.com) ([code](https://github.com/Benabens/portfolio))</sub>
+<sub>**Other projects:** [RISC-V processor in Verilog](https://github.com/Benabens/rv32i-cpu) (single-cycle and multicycle, checked against its own simulator) · [Verilog digital-logic library](https://github.com/Benabens/fds-digital-logic) (self-checking testbench for every module) · networking and UNIX-filesystem project in C (EPFL CS-202, in a pair) · VeriReason, a PyTorch Transformer from first principles *(in progress)* · [Reed-Solomon QR-code generator](https://github.com/Benabens/QRCodeGenerator) (Java, CS-107) · [my website](https://benjaminabensur.com) ([code](https://github.com/Benabens/portfolio))</sub>
 
 ---
 
@@ -60,4 +60,4 @@ Learns each course's exam format from past papers and generates practice exams i
 **ML & AI** — PyTorch, scikit-learn, NumPy, pandas, matplotlib<br>
 **Agents & LLMs** — multi-agent orchestration, MCP, tool calling, RAG, LLM evals, context engineering, guardrails, Claude Code, Codex<br>
 **Web & systems** — Next.js, React, Node.js, REST APIs, PostgreSQL, Supabase, Docker, GitHub Actions, Linux, POSIX sockets, Git<br>
-**Spoken** — French (native), English (fluent), Hebrew (basic), Spanish (basic)
+**Spoken** — French (native), English (fluent), Spanish (basic)
