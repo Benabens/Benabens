@@ -21,7 +21,7 @@ Predicts gaming-addiction level (3 classes) and score (0–10) from gaming and m
 
 **[ReCHor](https://github.com/Benabens/ReCHor)** — multi-criteria route optimizer for Swiss public transport<br>
 <sub>Java · C++</sub><br>
-Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. A C++ rewrite of the core search replaces the walk over each Pareto front with cumulative label vectors: about 4x faster on a single thread, with results identical to the Java engine on 110 test destinations.
+Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++, about 4x faster on one thread: compact label arrays replace list scans, with the same results as the Java engine on 110 test destinations.
 
 **[Kairo](https://kairocareer.app)** — AI job-search platform *(code private)*<br>
 <sub>Python · TypeScript · Next.js · MCP · LLM APIs · PostgreSQL (Supabase) · Stripe · GitHub Actions · Railway · Vercel</sub><br>
@@ -38,7 +38,7 @@ Learns each course's exam format from past papers and generates practice exams i
 ## 💼 Experience
 
 - **Biosynex** *(Euronext-listed rapid diagnostics)* — AI Engineer, part-time · since Oct 2026<br>
-  Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. Shared agent memory (context engineering): a Markdown knowledge base every agent reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).
+  Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. A shared memory for the agents (context engineering): a knowledge base each one reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).
 - **EPFL** — Teaching Assistant, Mechanics (PHYS-101) and Linear Algebra (MATH-111) · since Sep 2026<br>
   Mechanics course of 1,000+ students; I lead a weekly exercise session and answer questions on the course forum.
 - **NanoSynex** *(Technion medtech spin-off)* — Software Engineer, ML & Statistical Modeling · Jun – Sep 2024<br>
@@ -46,7 +46,7 @@ Learns each course's exam format from past papers and generates practice exams i
 - **BABOO** — founder & event producer, Lausanne · 2025<br>
   Produced 3 club nights end to end that brought in CHF 10,000.
 
-**Leadership** — co-directed a one-month summer camp for 80 children with a team of 15 counsellors (€80k budget) · co-instructor of a one-week Linear Algebra bootcamp for 30 EPFL first-year students.
+**Leadership** — co-directed a one-month summer camp for 80 children with a team of 15 counselors (€80k budget) · co-instructor of a one-week Linear Algebra bootcamp for 30 EPFL first-year students.
 
 ---
 
