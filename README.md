@@ -21,7 +21,7 @@ Predicts gaming-addiction level (3 classes) and score (0–10) from gaming and m
 
 **[ReCHor](https://github.com/Benabens/ReCHor)** — multi-criteria route optimizer for Swiss public transport<br>
 <sub>Java · C++</sub><br>
-Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++, about 4x faster on one thread: compact label arrays replace list scans, with the same results as the Java engine on 110 test destinations.
+Computes every Pareto-optimal journey (departure, arrival, changes) from 33,500 stations to a destination in one scan of a day's 2.7M connections (Connection Scan Algorithm), on memory-mapped timetables. The core search is rewritten in C++: about 4x faster on one thread, and 37 searches per second on 8 threads (10 on one), with the same results as the Java engine on 110 test destinations.
 
 **[Kairo](https://kairocareer.app)** — AI job-search platform, live subscription product · [code excerpt](https://github.com/Benabens/kairo)<br>
 <sub>Python · TypeScript · Next.js · MCP · LLM APIs · PostgreSQL (Supabase) · Stripe · GitHub Actions · Railway · Vercel</sub><br>
