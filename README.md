@@ -38,7 +38,7 @@ Learns each course's exam format from past papers and generates practice exams i
 ## 💼 Experience
 
 - **Biosynex** *(Euronext-listed rapid diagnostics)* — AI Engineer, part-time · since Oct 2026<br>
-  Built a multi-agent harness: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees, reviews each pull request and sends failures back, with work routed across models by difficulty. A shared memory for the agents (context engineering): a knowledge base each one reads first and updates after, so any agent can resume any task. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).
+  Built a multi-agent harness for long-running work: an orchestrator splits specs into testable tickets, runs parallel coding agents in isolated git worktrees with their own skills and permissions, reviews each pull request and sends failures back. Built its context layer: a long-term memory each agent reads first and updates after, so any agent can resume any task. Made it run unattended: model routing by difficulty, crash recovery, retry and usage limits, and human approval for irreversible actions. Using it to deliver two products, now in design: a B2B ordering platform for pharmacies, and an executive's assistant on Claude Enterprise (nightly agent over email, Teams and calendar; permission-aware RAG on SharePoint documents).
 - **EPFL, Digital Epidemiology Lab** *(Prof. Marcel Salathé)* — Undergraduate AI Researcher · Dec 2026 – Jun 2027<br>
   Research on Transformer models that predict a person's blood-glucose curve for the two hours after a meal, from glucose-sensor and meal data of 1,000+ participants. First step: a benchmark on people the models have never seen, to measure how well they work for a new user.
 - **EPFL** — Teaching Assistant, Mechanics (PHYS-101) and Linear Algebra (MATH-111) · since Sep 2026<br>
@@ -58,6 +58,6 @@ Learns each course's exam format from past papers and generates practice exams i
 
 **Languages** — Python, TypeScript/JavaScript, Java, C/C++, SQL, Verilog, x86/RISC-V assembly<br>
 **ML & AI** — PyTorch, scikit-learn, NumPy, pandas, matplotlib<br>
-**Agents & LLMs** — multi-agent orchestration, MCP, tool calling, RAG, LLM evals, context engineering, guardrails, Claude Code, Codex<br>
+**Agents & LLMs** — agent harnesses, context engineering, agent memory, MCP, tool calling, RAG, LLM evals, guardrails, Claude Code, Codex<br>
 **Web & systems** — Next.js, React, Node.js, REST APIs, PostgreSQL, Supabase, Docker, GitHub Actions, Linux, POSIX sockets, Git<br>
 **Spoken** — French (native), English (fluent), Spanish (basic)
